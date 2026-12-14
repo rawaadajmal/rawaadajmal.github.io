@@ -1,160 +1,105 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arrow Puzzle Master — Rawaad Ajmal</title>
-<meta name="description" content="Arrow Puzzle Master is a relaxing arrow puzzle game. Tap the arrows in the right order, clear the board, and travel through six themed worlds.">
-<link rel="icon" href="data:,">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rawaad Ajmal — Android Apps</title>
+<meta name="description" content="Official website of Rawaad Ajmal, independent Android developer. Apps: Arrow Puzzle Master, PicHide, VidOrb, Zikr Tasbih Counter, PromptVault.">
 <style>
-  :root{
-    --green:#0B3B2C;
-    --green-dark:#082B20;
-    --cream:#FFF9EF;
-    --ink:#1A2B25;
-    --muted:#5A6B64;
-    --line:#E8DCC8;
-    --gold:#E8B84B;
-    --card:#FFFFFF;
-  }
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    margin:0;
-    background:var(--cream);
-    color:var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height:1.65;
-    font-size:17px;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:var(--green); text-decoration: underline; text-underline-offset: 2px;}
-  a:hover{color:var(--green-dark);}
-
-  /* Header / Hero */
-  header{
-    background:var(--green);
-    color:#FFF9EF;
-    padding:64px 20px 56px;
-    text-align:center;
-  }
-  .hero-inner{max-width:720px; margin:0 auto;}
-  .badge{
-    display:inline-flex; align-items:center; gap:8px;
-    border:1px solid rgba(255,249,239,.35);
-    color:#FFE9A8;
-    font-size:13px; letter-spacing:.14em; text-transform:uppercase;
-    padding:7px 14px; border-radius:999px; margin-bottom:22px;
-  }
-  .badge i{width:7px;height:7px;border-radius:50%;background:var(--gold);display:inline-block;}
-  h1{
-    font-size:clamp(38px, 7vw, 58px);
-    line-height:1.05; margin:0 0 18px; font-weight:800; letter-spacing:-0.02em;
-    color:#FFFFFF;
-  }
-  .subtitle{
-    font-size:clamp(17px, 2.6vw, 20px);
-    line-height:1.55; color:#DDE8E1; max-width:620px; margin:0 auto 32px;
-  }
-  .play-btn{
-    display:inline-flex; align-items:center; gap:12px;
-    background:#FFFFFF; color:var(--green);
-    font-weight:700; font-size:17px; text-decoration:none;
-    padding:14px 26px; border-radius:12px; min-height:52px;
-    box-shadow:0 10px 28px rgba(0,0,0,.22);
-  }
-  .play-btn:hover{background:#FFF3D6; color:var(--green-dark);}
-  .play-btn svg{flex-shrink:0;}
-  .hero-meta{margin-top:18px; font-size:14px; color:#A9BFB4;}
-
-  /* Layout */
-  main{max-width:760px; margin:0 auto; padding:0 20px;}
-  section{padding:44px 0 8px;}
-  section + section{border-top:1px solid var(--line); margin-top:36px;}
-  h2{
-    font-size:28px; line-height:1.2; margin:0 0 16px; color:var(--green);
-    font-weight:800; letter-spacing:-0.01em;
-  }
-  p{margin:0 0 16px;}
-  .lead{font-size:18px; color:#2E3D37;}
-
-  /* Features */
-  .features{list-style:none; margin:8px 0 0; padding:0; display:grid; gap:14px;}
-  .features li{
-    background:var(--card); border:1px solid var(--line); border-radius:14px;
-    padding:18px 20px 18px 52px; position:relative; line-height:1.6;
-  }
-  .features li::before{
-    content:""; position:absolute; left:20px; top:24px;
-    width:10px; height:10px; border-radius:50%; background:var(--green);
-    box-shadow:0 0 0 4px #E6EFEA;
-  }
-  .features strong{color:var(--green);}
-
-  /* Privacy */
-  #privacy{
-    background:var(--card); border:1px solid var(--line); border-radius:16px;
-    padding:32px 28px 12px; margin-top:44px;
-  }
-  #privacy h2{font-size:26px;}
-  #privacy h3{font-size:17px; margin:26px 0 8px; color:var(--green); font-weight:700;}
-  #privacy p{font-size:16px; color:#2E3D37;}
-  #privacy a{overflow-wrap:anywhere; word-break:break-word;}
-  .effective{font-weight:600; color:var(--muted); font-size:15px !important; margin-bottom:4px;}
-
-  /* Footer */
-  footer{
-    margin-top:56px; background:var(--green); color:#DDE8E1;
-    padding:28px 20px; text-align:center; font-size:15px;
-  }
-  footer a{color:#FFE9A8;}
-  footer .sep{margin:0 10px; opacity:.5;}
-
-  @media (max-width:520px){
-    header{padding:48px 18px 44px;}
-    section{padding:36px 0 4px;}
-    #privacy{padding:24px 20px 8px;}
-    .play-btn{width:100%; justify-content:center;}
-  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         background:#0b1026; color:#e8ebf5; line-height:1.6; }
+  header { text-align:center; padding:64px 20px 40px;
+           background:linear-gradient(180deg,#131a3d 0%,#0b1026 100%); }
+  header h1 { font-size:2.4rem; letter-spacing:.5px; }
+  header p  { color:#a9b2d0; margin-top:10px; font-size:1.05rem; }
+  main { max-width:920px; margin:0 auto; padding:10px 20px 60px; }
+  h2.section { font-size:1.5rem; margin:44px 0 18px; color:#fff; }
+  .apps { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; }
+  .card { background:#161e42; border:1px solid #26306b; border-radius:16px; padding:24px; }
+  .card h3 { font-size:1.25rem; margin-bottom:6px; }
+  .card p  { color:#a9b2d0; font-size:.97rem; min-height:72px; }
+  .badge { display:inline-block; font-size:.72rem; font-weight:700; letter-spacing:.6px;
+           padding:3px 10px; border-radius:999px; margin-bottom:12px; text-transform:uppercase; }
+  .live { background:#0e3d24; color:#3ddc84; }
+  .soon { background:#3d320e; color:#ffcf4d; }
+  .btn { display:inline-block; margin-top:14px; background:#3ddc84; color:#062b18;
+         font-weight:700; text-decoration:none; padding:10px 20px; border-radius:10px; }
+  .btn:hover { background:#5ae89b; }
+  .links { margin-top:12px; font-size:.9rem; }
+  .links a { color:#7ea6ff; text-decoration:none; margin-right:14px; }
+  .links a:hover { text-decoration:underline; }
+  #privacy { background:#101737; border:1px solid #26306b; border-radius:16px;
+             padding:30px; margin-top:50px; }
+  #privacy h2 { font-size:1.4rem; margin-bottom:8px; }
+  #privacy h3 { font-size:1.05rem; margin:20px 0 6px; color:#fff; }
+  #privacy p, #privacy li { color:#c3cbe6; font-size:.97rem; }
+  #privacy a { color:#7ea6ff; }
+  .effective { color:#8b96bd; font-size:.9rem; }
+  footer { text-align:center; padding:28px 20px 40px; color:#8b96bd; font-size:.92rem; }
+  footer a { color:#7ea6ff; text-decoration:none; }
+  .sep { margin:0 8px; }
 </style>
 </head>
 <body>
 
 <header>
-  <div class="hero-inner">
-    <h1>Arrow Puzzle Master</h1>
-    <p class="subtitle">A relaxing arrow puzzle game. Tap the arrows in the right order, clear the board, and travel through six themed worlds.</p>
-    <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.rawaadajmal.puzzlegame" target="_blank" rel="noopener">
-      <svg width="20" height="22" viewBox="0 0 24 24" fill="#0B3B2C" aria-hidden="true"><path d="M4 3.5v17c0 .8.9 1.3 1.6.9l13.2-8.5c.6-.4.6-1.4 0-1.8L5.6 2.6C4.9 2.2 4 2.7 4 3.5Z"/></svg>
-      Get it on Google Play
-    </a>
-  </div>
+  <h1>Rawaad Ajmal</h1>
+  <p>Independent Android developer building simple, useful apps for everyone.</p>
 </header>
 
 <main>
+  <h2 class="section">My Apps</h2>
+  <div class="apps">
 
-  <section>
-    <h2>About the game</h2>
-    <p class="lead">Arrow Puzzle Master is a casual puzzle game built around one simple idea: every arrow on the board can only leave in one direction, and only when its path is clear. Find the right order, clear the board, and move forward — easy to learn, satisfying to master.</p>
-  </section>
+    <div class="card">
+      <span class="badge live">Live on Google Play</span>
+      <h3>Arrow Puzzle Master</h3>
+      <p>A relaxing arrow puzzle game. Follow the arrows, plan your moves and clear every level at your own pace.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.rawaadajmal.puzzlegame">Get it on Google Play</a>
+      <div class="links"><a href="#privacy">Privacy Policy</a></div>
+    </div>
 
-  <section>
-    <h2>Features</h2>
-    <ul class="features">
-      <li><strong>Adventure mode:</strong> 300 levels across 6 themed zones — Forest, Desert, Ice, Volcano, Ocean and Space — each harder than the last, with a boss level at the end of every zone.</li>
-      <li><strong>Daily Challenge:</strong> a new 7-day challenge journey with streaks. Clear a day to earn 1,000 points.</li>
-      <li><strong>Points to Lives:</strong> turn your earned points into extra lives whenever you need them.</li>
-      <li>Six visual themes and gentle sound effects for a calm, focused game feel.</li>
-      <li>Plays offline — your progress is saved on your own device.</li>
-    </ul>
-  </section>
+    <div class="card">
+      <span class="badge live">Live on Google Play</span>
+      <h3>PicHide — Hide Private Photos</h3>
+      <p>Keep your private photos and videos safe in an encrypted vault, protected by your PIN. Hidden items disappear from your gallery.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.rawaadajmal.pichide">Get it on Google Play</a>
+    </div>
 
-  <section>
-    <h2>About the developer</h2>
-    <p>Arrow Puzzle Master is designed and developed by Rawaad Ajmal, an independent Android developer from Pakistan. Questions, feedback and suggestions are welcome at <a href="mailto:rawaadajmal.apps@gmail.com">rawaadajmal.apps@gmail.com</a>.</p>
-  </section>
+    <div class="card">
+      <span class="badge soon">Coming Soon</span>
+      <h3>VidOrb — Video Downloader</h3>
+      <p>Save videos from TikTok, Facebook and Pinterest in seconds. Copy a link, tap the Orb, and your video downloads fast.</p>
+      <div class="links"><a href="vidorb-privacy-policy.html">Privacy Policy</a></div>
+    </div>
 
-  <section id="privacy">
+    <div class="card">
+      <span class="badge soon">Coming Soon</span>
+      <h3>Zikr Tasbih Counter</h3>
+      <p>A calm digital tasbih for daily dhikr, with targets, daily counts and streaks. Free, with no ads.</p>
+      <div class="links">
+        <a href="tasbih-privacy-policy.html">Privacy Policy</a>
+        <a href="tasbih-terms-of-service.html">Terms of Service</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="badge soon">Coming Soon</span>
+      <h3>PromptVault — Viral AI Videos</h3>
+      <p>A growing library of ready-to-use AI video prompts with example videos, so anyone can create viral AI content.</p>
+      <div class="links"><a href="promptvault-privacy-policy.html">Privacy Policy</a></div>
+    </div>
+
+  </div>
+
+  <h2 class="section">About the Developer</h2>
+  <p style="color:#c3cbe6">I am Rawaad Ajmal, an independent Android developer from Pakistan.
+  I design and build each app myself, with a focus on clean design, privacy and a smooth
+  experience on everyday phones. Questions or feedback are always welcome at
+  <a href="mailto:rawaadajmal.apps@gmail.com" style="color:#7ea6ff">rawaadajmal.apps@gmail.com</a>.</p>
+
+<section id="privacy">
     <h2>Privacy Policy — Arrow Puzzle Master</h2>
     <p class="effective">Effective Date: November 23, 2026</p>
 
@@ -187,6 +132,7 @@
 
 <footer>
   © 2026 Rawaad Ajmal <span class="sep">·</span> <a href="#privacy">Privacy Policy</a>
+  <span class="sep">·</span> <a href="mailto:rawaadajmal.apps@gmail.com">Contact</a>
 </footer>
 
 </body>
