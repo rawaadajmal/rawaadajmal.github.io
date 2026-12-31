@@ -1,0 +1,11 @@
+{
+  "ads": true,
+  "banner": true,
+  "interstitial": true,
+  "interstitialGapMinutes": 3,
+  "latestVersion": 0,
+  "updateMessage": "",
+  "minVersion": 6,
+  "maintenance": false,
+  "message": ""
+}
